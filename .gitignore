@@ -1,0 +1,8 @@
+# Only track the public documentation and issue template.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
