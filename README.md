@@ -6,6 +6,8 @@ Watch the headlamps catch falling snow on the march into Narshe. Press **F1** to
 
 **You’ll need your own Final Fantasy III (US) or Final Fantasy VI (Japan) SNES ROM.** The downloads include neither a ROM nor a soundtrack.
 
+Curious how the project got here? Read the [full development history](HISTORY.md).
+
 ## Trailer
 
 https://github.com/user-attachments/assets/22cf930a-4e97-4812-9cba-1cf1789a116f
