@@ -6,6 +6,30 @@ Watch the headlamps catch falling snow on the march into Narshe. Press **F1** to
 
 **You’ll need your own Final Fantasy III (US) or Final Fantasy VI (Japan) SNES ROM.** The downloads include neither a ROM nor a soundtrack.
 
+## Trailer
+
+https://github.com/user-attachments/assets/22cf930a-4e97-4812-9cba-1cf1789a116f
+
+[Download the trailer](https://github.com/saieno/FF6-HD2D/raw/refs/heads/main/images/FF6-HD-2D-trailer-2026-12-26-1080p.mp4) · 1080p · 1:40 · 85.2 MiB
+
+## Screenshots
+
+![Magitek Armor marching to Narshe](images/01-magitek-march.jpg)
+
+| Original | HD-2D |
+| --- | --- |
+| ![Figaro Castle, original](images/03b-figaro-castle-original.jpg) | ![Figaro Castle, HD-2D](images/03-figaro-castle.jpg) |
+
+| | |
+| --- | --- |
+| ![Narshe](images/02-narshe.jpg) | ![Lete River](images/04-lete-river.jpg) |
+| ![Phantom Train](images/05-phantom-train.jpg) | ![Opera House](images/06-opera-house.jpg) |
+| ![Vector](images/07-vector.jpg) | ![Cranes](images/08-cranes.jpg) |
+| ![Tritoch](images/09-tritoch.jpg) | ![The Falcon](images/10-falcon.jpg) |
+| ![Jidoor](images/13-jidoor.jpg) | ![Kefka](images/12-kefka.jpg) |
+
+![Doma Castle in ultrawide](images/11-doma-ultrawide.jpg)
+
 ## Download and play
 
 **Version 1.0.0** · [Windows x64 ZIP](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/FF6-HD-2D-1.0.0-windows-x86_64.zip) · [Linux x86-64 tar.gz](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/FF6-HD-2D-1.0.0-linux-x86_64.tar.gz) · [SHA-256 checksums](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/SHA256SUMS)

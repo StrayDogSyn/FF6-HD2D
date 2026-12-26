@@ -1,4 +1,4 @@
-# Only track the public documentation and issue template.
+# Only track the public documentation, issue template and README media.
 *
 !/.gitignore
 !/README.md
@@ -6,3 +6,6 @@
 !/.github/
 !/.github/ISSUE_TEMPLATE/
 !/.github/ISSUE_TEMPLATE/bug_report.md
+!/images/
+!/images/*.jpg
+!/images/FF6-HD-2D-trailer-2026-12-26-1080p.mp4
