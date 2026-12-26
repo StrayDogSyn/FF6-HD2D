@@ -10,7 +10,7 @@ Curious how the project got here? Read the [full development history](HISTORY.md
 
 ## Trailer
 
-https://github.com/user-attachments/assets/22cf930a-4e97-4812-9cba-1cf1789a116f
+https://github.com/user-attachments/assets/abbb1756-50dd-4346-921a-decf1525ebb7
 
 [Download the trailer](https://github.com/saieno/FF6-HD2D/raw/refs/heads/main/images/FF6-HD-2D-trailer-1080p.mp4) · 1080p · 1:40 · 85.2 MiB
 
