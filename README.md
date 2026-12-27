@@ -12,7 +12,7 @@ Curious how the project got here? Read the [full development history](HISTORY.md
 
 https://github.com/user-attachments/assets/abbb1756-50dd-4346-921a-decf1525ebb7
 
-[Download the trailer](https://github.com/saieno/FF6-HD2D/raw/refs/heads/main/images/FF6-HD-2D-trailer-1080p.mp4) · 1080p · 1:40 · 85.2 MiB
+[Watch on YouTube](https://www.youtube.com/watch?v=Aj09TozyF54) · [Download the trailer](https://github.com/saieno/FF6-HD2D/raw/refs/heads/main/images/FF6-HD-2D-trailer-1080p.mp4) · 1080p · 1:40 · 85.2 MiB
 
 ## Screenshots
 
@@ -42,7 +42,7 @@ Both builds require an **x86-64 computer** and a graphics driver that supports *
 
 | Platform | Getting started | Testing |
 | --- | --- | --- |
-| Windows 10 or 11 | Extract the ZIP. Keep `SDL3.dll` beside `ff6hd.exe` and run `ff6hd.exe`. | Tested through Wine on Linux. Native Windows testing is pending. |
+| Windows 10 or 11 | Extract the ZIP. Keep `SDL3.dll` beside `ff6hd.exe` and run `ff6hd.exe`. | Tested on a Windows PC and through Wine on Linux. |
 | Linux | Extract the archive. Install the SDL3, libepoxy and FreeType runtime libraries, then run `./ff6hd` from the extracted folder. | Startup tested on an AMD Radeon 880M. Requires glibc 2.43 and GLIBCXX_3.4.32. |
 
 1. Keep the `notices` folder next to the executable. The shaders, data tables, Japanese font and title art are built in.
@@ -74,6 +74,10 @@ With partial support, the original picture takes over in scenes the renderer can
 | F11 / F12 | Toggle fullscreen / take a screenshot |
 
 Gamepads work too. Hold **Select + Start** to open options.
+
+### Optional Pixel Remaster soundtrack
+
+If you own the Steam version of the Pixel Remaster, you can import its soundtrack from your own installation. Open the **Audio** page in the options to start. The SNES music stays the default.
 
 ### Saves and updates
 

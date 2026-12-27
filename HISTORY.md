@@ -49,7 +49,7 @@ the town map audit.
   RoSE 1.13 have partial support. Unrecognised scenes
   fall back to the original picture.
 * The Linux and Windows players require OpenGL 4.5. The Windows build was
-  tested under Wine on Linux. Native Windows testing is still outstanding.
+  tested under Wine on Linux before release and on a Windows PC afterwards.
 
 ### Development through 1.0.0
 

@@ -12,6 +12,6 @@ The Phantom Train’s wheels make a full turn every 24 frames. During testing, t
 
 ### Compatibility notes
 
-- Both players require OpenGL 4.5. The Windows build has been tested under Wine on Linux. Native Windows testing is pending.
+- Both players require OpenGL 4.5. The Windows build has been tested on a Windows PC and under Wine on Linux.
 - The Linux player requires glibc 2.43 and GLIBCXX_3.4.32. Older distributions may need newer runtime libraries.
 - A few full-screen battle effects still use the original picture. Some slopes in the Serpent Trench and on the mine-cart ride may look flatter than expected.
