@@ -34,7 +34,7 @@ https://github.com/user-attachments/assets/abbb1756-50dd-4346-921a-decf1525ebb7
 
 ## Download and play
 
-**Version 1.0.0** · [Windows x64 ZIP](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/FF6-HD-2D-1.0.0-windows-x86_64.zip) · [Linux x86-64 tar.gz](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/FF6-HD-2D-1.0.0-linux-x86_64.tar.gz) · [SHA-256 checksums](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0/SHA256SUMS)
+**[Version 1.0.0a · AMD GPU fix](https://github.com/saieno/FF6-HD2D/releases/tag/1.0.0a)** · [Windows x64 ZIP](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0a/FF6-HD-2D-1.0.0a-windows-x86_64.zip) · [Linux x86-64 tar.gz](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0a/FF6-HD-2D-1.0.0a-linux-x86_64.tar.gz) · [SHA-256 checksums](https://github.com/saieno/FF6-HD2D/releases/download/1.0.0a/SHA256SUMS)
 
 See [all releases](https://github.com/saieno/FF6-HD2D/releases) for release notes. GitHub’s automatic “Source code” archives contain the public project notes and support files only.
 

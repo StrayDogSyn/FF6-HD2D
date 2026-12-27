@@ -1,5 +1,9 @@
 # Release notes
 
+## [1.0.0a · AMD GPU fix](https://github.com/saieno/FF6-HD2D/releases/tag/1.0.0a)
+
+Both the Windows and Linux builds include the AMD GPU fix. If you use an AMD graphics card and already have 1.0.0, download the updated build for your platform.
+
 ## 1.0.0 · First public release
 
 The Windows and Linux players bring HD-2D scenery to towns, dungeons, the world map and battles. Press **F1** during play to switch views. You can remap controls, adjust lighting and depth of field, and keep up to eight quick saves per ROM.
