@@ -43,11 +43,11 @@ Both builds require an **x86-64 computer** and a graphics driver that supports *
 | Platform | Getting started | Testing |
 | --- | --- | --- |
 | Windows 10 or 11 | Extract the ZIP. Keep `SDL3.dll` beside `ff6hd.exe` and run `ff6hd.exe`. | Tested through Wine on Linux. Native Windows testing is pending. |
-| Linux | Extract the archive. Install the SDL3, libepoxy and FreeType runtime libraries, then run `./ff6hd` from the extracted folder. | Tested on Linux with an NVIDIA GPU. Requires glibc 2.43 and GLIBCXX_3.4.32. |
+| Linux | Extract the archive. Install the SDL3, libepoxy and FreeType runtime libraries, then run `./ff6hd` from the extracted folder. | Startup tested on an AMD Radeon 880M. Requires glibc 2.43 and GLIBCXX_3.4.32. |
 
-1. Keep the whole folder together, including `share` and `notices`.
+1. Keep the `notices` folder next to the executable. The shaders, data tables, Japanese font and title art are built in.
 2. On **Pick the ROM**, browse to your `.sfc` or `.smc` file, or drop it onto the window.
-3. Check the revision on **ROM check** and choose **Play**. The first launch takes longer while the player prepares the graphics.
+3. Check the revision on **ROM check** and choose **Play**. Let **Preparing graphics** finish. The first launch can take a few minutes. Later launches load the cached programs before the title screen.
 
 To switch ROMs later, open **Options → Game → Change ROM** and restart the player.
 
@@ -96,7 +96,7 @@ The renderer checks which level the party is on. The bridge test uses two saved 
 
 ## Feedback and source availability
 
-This repository is for player downloads, release notes and bug reports. Development is private. The engine source and build tools aren’t published here. The shaders and data tables are built into the player executable.
+This repository is for player downloads, release notes and bug reports. Development is private. The engine source and build tools aren’t published here.
 
 If something looks wrong, [report a bug](https://github.com/saieno/FF6-HD2D/issues/new?template=bug_report.md). Include the release version, ROM revision, operating system, GPU and steps to reproduce it. For a visual issue, try **F12** in both views using **F1** to switch. Please keep ROMs, save states, extracted assets and music out of reports.
 
